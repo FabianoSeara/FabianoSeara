@@ -11,7 +11,7 @@
 ### technologies that I use in my day!
 
 <p align="center">
-  <img src="https://tech-stack.wontory.dev/api/orbit?text=Meu+Stack&slugs=docker,git,github,python,linux&theme=dark" alt="Animated Tech Stack" />
+  <img src="https://tech-stack.wontory.dev/api/orbit?text=My+Stack&slugs=docker,git,github,python,linux&theme=dark" alt="Animated Tech Stack" />
 </p>
 
 Passionate about technology and DevSecOps 🛡️
