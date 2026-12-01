@@ -1,4 +1,4 @@
-### Hello! I'am Fabiano Seara 🖐️
+### Hello! I'm Fabiano Seara 🖐️
 
 <p align="left">
   <a href="https://www.linkedin.com/in/fabiano-se%C3%A1ra-074892239/?locale=en">
@@ -8,7 +8,7 @@
 
 
 
-### technologies that I use in my day!
+### "Technologies I use day to day"
 
 <p align="center">
   <img src="https://tech-stack.wontory.dev/api/orbit?text=My+Stack&slugs=docker,git,github,python,linux&theme=dark" alt="Animated Tech Stack" />
